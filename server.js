@@ -4,6 +4,8 @@ const dotenv       = require('dotenv')
 const path         = require('path')
 const connectDB    = require('./config/db')
 const errorHandler = require('./middleware/errorHandler')
+const helmet       = require('helmet')
+const rateLimit    = require('express-rate-limit')
 
 // Load env vars
 dotenv.config()
@@ -13,13 +15,26 @@ connectDB()
 
 const app = express()
 
-// ── Core Middleware ─────────────────────────────
+// Security headers
+app.use(helmet())
+
+// Rate limit
+const limiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: 100,
+  message: {
+    success: false,
+    message: 'Too many requests. Please try again after 15 minutes.',
+  },
+})
+
+app.use(limiter)
+
+
 app.use(cors({
-  origin:      process.env.CLIENT_URL || 'http://localhost:5173',
-  credentials: true,
-  methods:     ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
-  allowedHeaders: ['Content-Type', 'Authorization'],
-}))
+  origin: ["https://asadinfo.com", "https://www.asadinfo.com"],
+  methods: ["GET", "POST"]
+}));
 
 app.use(express.json())
 app.use(express.urlencoded({ extended: true }))
@@ -29,7 +44,7 @@ app.use(express.urlencoded({ extended: true }))
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')))
 
 // ── Request Logger (development) ───────────────
-if (process.env.NODE_ENV === 'development') {
+if (process.env.NODE_ENV === 'production') {
   app.use((req, res, next) => {
     console.log(`[${new Date().toISOString()}] ${req.method} ${req.url}`)
     next()
@@ -41,6 +56,7 @@ app.use('/api/auth',     require('./routes/authRoutes'))
 app.use('/api/user',     require('./routes/userRoutes'))
 app.use('/api/projects', require('./routes/projectRoutes'))
 app.use('/api/contact',  require('./routes/contactRoutes'))
+app.use('/api/track',    require('./routes/visitRoutes'))
 
 // ── Health Check ────────────────────────────────
 app.get('/', (req, res) => {
@@ -72,7 +88,7 @@ app.use(errorHandler)
 const PORT = process.env.PORT || 5000
 app.listen(PORT, () => {
   console.log('\n─────────────────────────────────────────')
-  console.log(`🚀  Server running in ${process.env.NODE_ENV || 'development'} mode`)
+  console.log(`🚀  Server running in ${process.env.NODE_ENV || 'production'} mode`)
   console.log(`🌐  http://localhost:${PORT}`)
   console.log(`📁  Uploads: http://localhost:${PORT}/uploads`)
   console.log('─────────────────────────────────────────\n')
