@@ -2,18 +2,20 @@ const mongoose = require('mongoose')
 
 const visitSchema = new mongoose.Schema({
   ip: String,
-  userAgent: String,
+  page: String,
   referrer: String,
-  path: String,
-  currentUrl: String,
+  fullUrl: String,
   language: String,
   platform: String,
   screen: String,
-  timezone: String,
-  createdAt: {
-    type: Date,
-    default: Date.now,
+  browserName: String,
+  osName: String,
+  deviceType: String,
+  timezone: {
+    type: String,
   },
-})
+},
+  {timestamps: true}
+)
 
 module.exports = mongoose.model('Visit', visitSchema)
