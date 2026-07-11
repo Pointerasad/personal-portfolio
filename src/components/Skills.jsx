@@ -44,7 +44,7 @@ const SKILLS = [
   },
   {
     icon: 'JS',
-    label: 'JavaScript / jQuery',
+    label: 'JavaScript / jQuery / Angular',
     pct: 85,
     iconBg: 'rgba(234, 179, 8, 0.18)',
     iconColor: '#eab308',
@@ -62,7 +62,7 @@ const SKILLS = [
   },
   {
     icon: '🔒',
-    label: 'Spring Security / OAuth2',
+    label: 'Spring Security /Authentication /Authorization/ OAuth2',
     pct: 85,
     iconBg: 'rgba(239, 68, 68, 0.15)',
     iconColor: '#ef4444',
@@ -98,7 +98,7 @@ const SKILLS = [
   },
   {
     icon: '☁️',
-    label: 'Azure Cloud / DevOps',
+    label: 'Azure Board (Agile methodology) / Cloud / DevOps',
     pct: 75,
     iconBg: 'rgba(37, 99, 235, 0.15)',
     iconColor: '#2563eb',
@@ -108,7 +108,7 @@ const SKILLS = [
   // Data
   {
     icon: '📊',
-    label: 'Data Engineering / Spark / BigQuery',
+    label: 'Data Engineering / Spark / BigQuery /DBT',
     pct: 70,
     iconBg: 'rgba(245, 158, 11, 0.15)',
     iconColor: '#f59e0b',
