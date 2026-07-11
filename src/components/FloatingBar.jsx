@@ -1,10 +1,11 @@
 import React from "react";
+import profileImg from "../cv/Md_Asadul_Islam_Asad_CV.pdf";
 
 export default function FloatingBar() {
 
 
   function downloadCV() {
-  fetch("/cv/Md_Asadul_Islam_Asad_CV.pdf")
+  fetch(profileImg)
     .then((response) => response.blob())
     .then((blob) => {
       // Create a URL for the blob
