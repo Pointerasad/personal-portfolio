@@ -93,7 +93,7 @@ export default function Contact() {
           <div className="form-row">
             <div className="form-group">
               <label className="form-label">Your name</label>
-              <input className="form-control" type="text" name="name" placeholder="John Smith" value={form.name} onChange={onChange} />
+              <input className="form-control" type="text" name="name" placeholder="john" value={form.name} onChange={onChange} />
             </div>
             <div className="form-group">
               <label className="form-label">Email address</label>

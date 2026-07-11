@@ -14,7 +14,7 @@ export default function Navbar() {
   /* scroll spy — only on home page */
   useEffect(() => {
     if (pathname !== '/') return
-    const ids = ['hero','skills','experience','about','projects','services','testimonials','contact']
+    const ids = ['hero','skills','experience','projects','services','achievements','blog','contact']
     const onScroll = () => {
       let cur = 'hero'
       ids.forEach(id => {
@@ -39,7 +39,7 @@ export default function Navbar() {
 
   return (
     <nav>
-      <div className="nav-brand">Asadul Islam Asad<span>.</span></div>
+      <div className="nav-brand">Asadul Islam <span>Asad.</span></div>
 
       <button className="nav-toggle" onClick={() => setMenuOpen(o => !o)} aria-label="Menu">
         {menuOpen ? '✕' : '☰'}
@@ -49,12 +49,12 @@ export default function Navbar() {
         {isHome ? (
           <>
             <a href="#hero"          className={active==='hero'         ? 'active':''} onClick={close}>Home</a>
-            <a href="#about"         className={active==='about'        ? 'active':''} onClick={close}>About</a>
             <a href="#skills"        className={active==='skills'       ? 'active':''} onClick={close}>Skills</a>
             <a href="#experience"    className={active==='experience'   ? 'active':''} onClick={close}>Experience</a>
             <a href="#projects"      className={active==='projects'     ? 'active':''} onClick={close}>Projects</a>
             <a href="#services"      className={active==='services'     ? 'active':''} onClick={close}>Services</a>
-            <a href="#testimonials"  className={active==='testimonials' ? 'active':''} onClick={close}>Testimonials</a>
+            <a href="#achievements"  className={active==='achievements' ? 'active':''} onClick={close}>Achievements</a>
+            <a href="#blog"         className={active==='blog'        ? 'active':''} onClick={close}>Blog</a>
           </>
         ) : (
           <>

@@ -2,7 +2,7 @@ export default function Footer() {
   return (
     <footer>
       <div>
-        <div className="footer-brand">Asadul Islam Asad<span>.</span></div>
+        <div className="footer-brand">Asadul Islam <span>Asad.</span></div>
         <div className="footer-copy">&copy; {new Date().getFullYear()} Md. Asadul Islam Asad &middot; Senior Software Engineer</div>
       </div>
       <div className="footer-links">

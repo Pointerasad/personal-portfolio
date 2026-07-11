@@ -46,7 +46,7 @@ export default function Experience() {
     <section id="experience">
       <span className="section-label">&#x25CB; Career</span>
       <h2 className="section-title">Experience</h2>
-      <p className="section-desc">6+ years of progressive experience across enterprise software, CRM systems, and microservices architecture.</p>
+      <p className="section-desc">7+ years of progressive experience across enterprise software, CRM systems, and microservices architecture.</p>
       <div className="exp-timeline">
         {EXP.map(e => (
           <div className={`exp-card${e.current ? '' : ' past'}`} key={e.company}>

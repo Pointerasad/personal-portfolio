@@ -2,7 +2,9 @@ import { configureStore, createSlice, createAsyncThunk } from '@reduxjs/toolkit'
 import axios from 'axios'
 
 /* ── API ── */
-const API = axios.create({ baseURL: '/api' })
+const API = axios.create({ 
+   baseURL: 'https://api.asadinfo.com/api' 
+})
 API.interceptors.request.use(cfg => {
   const t = localStorage.getItem('token')
   if (t) cfg.headers.Authorization = `Bearer ${t}`
