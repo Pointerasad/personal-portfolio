@@ -1,4 +1,5 @@
 import profileImg from "../assets/profile_V2.png";
+import profileCv from "../cv/Md_Asadul_Islam_Asad_CV.pdf";
 
 const CalendarIcon = (
       <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6366f1" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -60,6 +61,12 @@ function Hero() {
 
           <a href="#contact" className="btn btn-outline">
             <span>✉</span> Get In Touch
+          </a>
+           <a href={profileCv} className="btn btn-download" target="_blank" download="Md_Asadul_islam_CV.pdf"
+           style={{color: "#5a4fcf" }}
+           >
+            <span>↓</span> Download CV
+            
           </a>
         </div>
 

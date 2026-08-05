@@ -891,7 +891,7 @@ footer {
   right: 64px;
   white-space: nowrap;
   background: rgba(255, 255, 255, 0.72);
-  color:  var(--accent, #5a4fcf);;
+  color:  var(--accent, #5a4fcf);
   padding: 9px 14px;
   border-radius: 999px;
   font-size: 13px;
@@ -940,7 +940,4 @@ footer {
     height: 46px;
   }
 
-  .floating-label {
-    display: none;
-  }
 }

@@ -116,7 +116,7 @@ const SKILLS = [
   },
   {
     icon: '📈',
-    label: 'Data Visualization / Analytics / Power BI',
+    label: 'Data Visualization / Analytics / Power BI / Jasper',
     pct: 70,
     iconBg: 'rgba(132, 204, 22, 0.15)',
     iconColor: '#84cc16',

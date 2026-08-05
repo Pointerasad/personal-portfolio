@@ -5,13 +5,14 @@ const EXP = [
     date:    'Nov 2023 – Present',
     current: true,
     bullets: [
-      'Develop and maintain back-end APIs & RESTful services using Spring Framework, Spring Boot, Spring Batch, AOP, Actuator, and JPA.',
-      'Design and implement microservices architecture, integrating seamlessly with ReactJS front-end.',
-      'Ensure system security with Spring Security, OAuth 2, and Microsoft Azure Cloud protocols.',
-      'Apply DevOps practices including Docker, CI/CD pipelines, and Kubernetes for efficient deployments.',
-      'Implemented Redis caching, reducing database load and boosting data retrieval speeds by 40%.',
-      'Increased code reliability and test coverage by 80% through TDD and automated testing frameworks.',
-      'Led the development & deployment of 5+ microservices & enterprise applications.',
+      'Drove full-stack delivery for a customer-facing insurance web and mobile platform, designing and implementing back-end APIs and microservices'+ 
+      'with Spring Boot, Spring Batch, AOP, and JPA, developing the ReactJS front-end, and securing the stack via Spring Security, OAuth 2, and Azure Cloud.',
+      'Cut data retrieval latency by 40% through Redis caching across core services and leveraged Kafka for event-driven messaging and notifications.',
+      'Raised test coverage to 80% using TDD and automated testing (JUnit, Mockito), improving release reliability.',
+      'Led development and deployment of 20+ production microservices and streamlined releases with Docker, Kubernetes, and Azure DevOps CI/CD'+ 
+      'pipelines.',
+      'Optimized SQL/PL-SQL database design and query performance (80%+ improvement) and produced Jasper/iText/Power BI reports powering'+ 
+      'business decision-making.'
     ],
   },
   {
@@ -20,11 +21,13 @@ const EXP = [
     date:    'Nov 2019 – Sep 2023',
     current: false,
     bullets: [
-      'Built & maintained back-end systems with Core Java, Spring Boot, JPA, Hibernate, & RESTful APIs using Redis & Kafka.',
-      'Developed front-end interfaces using HTML, CSS, JavaScript, jQuery, Ajax, & Thymeleaf.',
-      'Implemented system security via Spring Security (Authentication & Authorization) and OAuth 2.',
-      'Managed SQL/PLSQL database design, development, deployment, and configuration on Windows and Linux.',
-      'Delivered scalable, high-performance applications improving user experience and system efficiency.',
+      'Built back-end services in Core Java, Spring Boot, JPA, and Hibernate with in-memory caching to reduce response times, and delivered responsive'+ 
+      'front-ends in HTML, CSS, JavaScript, jQuery, Ajax, and Thymeleaf for 2K+ end users.',
+      'Directed end-to-end development of 6 modules, including authentication and authorization via Spring Security.',
+      'Integrated SMS services supporting both masking and non-masking delivery, handling 30–40K messages/month.',
+      'Launched a customer-facing public portal for customer service within a 3-week timeline to meet client requirements.',
+      'Managed relational database design, deployment, and configuration across 4 Windows and Linux servers for application services and Oracle'+ 
+      'databases.',
     ],
   },
   {
@@ -33,10 +36,12 @@ const EXP = [
     date:    'Jun 2018 – Jun 2019',
     current: false,
     bullets: [
-      'Developed front-end applications for Telkom CRM using HTML5, CSS3, JavaScript, jQuery, Ajax, and Thymeleaf.',
-      'Built back-end systems with Spring Boot, Hibernate, JPA, and RESTful APIs supporting CRM workflows.',
-      'Implemented security via Spring Security and OAuth 2.',
-      'Managed data migration and SQL-based database development for Telkom CRM.',
+      'Enterprise Data Migration: Orchestrated the transfer of millions of records from legacy systems to Oracle Siebel CRM, achieving 100% data integrity' 
+       +'with zero data loss',
+      'Architected scalable data structures and executed 60+ complex export/import workflows using Siebels Enterprise Integration Manager (EIM)',
+      'PL/SQL Development & Automation: Engineered 10+ advanced PL/SQL scripts for data transformation and automated recurring tasks via shell'+
+       'scripting and cron jobs, reducing manual processing time by 70%',
+      'Implemented data cleansing, deduplication, and validation frameworks, lifting data accuracy by 10–20% across enterprise systems.',
     ],
   },
 ]
